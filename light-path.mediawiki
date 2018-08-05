@@ -1,0 +1,19 @@
+### _******# ``Welcome to the opal-path wiki!******_
+diff --git a/light path b/light path
+new file mode 100644
+index3690000..081eac2
+--- /dev/null
++++ b/light path	
+@@ -0,0 +1,2 @@
+1+{prnt}-h20-pft[3wrap] - = male> 
+0++=? = (3merge6) 
+2+{prnt}_heat_tfft[6wrap]_ = female> 
+3+++? = F{chld} 3.12+++ = M{chld}
+={chld}*opal*bfft[9wrap]*= @t child> 
+
+Male parent appears h20-pft[3wrap]
+female is heat_tfft[6wrap]
+female child *opal*bfft[9wrap]3+++
+male child *fopal*bfft[9wrap]3.12+++
+F for fire opal female child
+
